@@ -1,0 +1,10 @@
+Project 1 Part 3 deployment video:
+
+YouTube link here = 
+
+The video demonstrates:
+
+- AWS S3 deployment
+- The deployed website running
+- The deployed website URL
+- Problems encountered during setup
