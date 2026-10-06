@@ -92,6 +92,6 @@ The deployed website was tested to confirm that the main pages were working.
 
 ## 7. Cost Discussion
 
-This project uses a small amount of S3 storage so the expected cost should be low, but AWS can charge for storage, requests, and data transfer. When you create a new AWS Free Tier account, you get $100 in credits immediately. As you explore key services, you can earn up to $100 more. The cost is little to none since a new account was created to implement it.
+This project uses a small amount of S3 storage with minimal traffic due it simply being a project so the expected cost should be low, but AWS can charge for storage, requests, and data transfer. Thankfully though, when you create a new AWS Free Tier account, you get $100 in credits immediately, therefore the cost is little to none since a new account was created to implement it and a hold of 1 dollar was put into a card.
 
 I checked the AWS S3 pricing information here: https://aws.amazon.com/s3/pricing/
